@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARF Pronto | Emissão de DARF e Curso SICALC Descomplicados</title>
+    <meta name="description" content="DARF Pronto: emita seu DARF em minutos com nossos atalhos diretos para o SICALC. Conheça os principais códigos DARF, calcule e pague sem erro. Curso completo de DARF e SICALC.">
+    <meta name="keywords" content="emitir darf, codigo darf, sicalc, darf online, curso darf, curso sicalc, darf carne leao, darf ganho capital, darf irpf">
+    <meta name="author" content="DARF Pronto">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #0A0E1A;
+            --bg-2: #111728;
+            --surface: #161D33;
+            --surface-2: #1E2740;
+            --line: rgba(255,255,255,0.08);
+            --text: #F2F4F8;
+            --text-dim: #9AA3B7;
+            --text-soft: #C4CADB;
+            --accent: #00E58A;
+            --accent-2: #00B873;
+            --accent-glow: rgba(0,229,138,0.18);
+            --warn: #FFB547;
+            --danger: #FF5C7A;
+            --info: #5DA4FF;
+            --radius-xs: 6px;
+            --radius-sm: 10px;
+            --radius: 16px;
+            --radius-lg: 22px;
+            --shadow-1: 0 4px 18px rgba(0,0,0,0.25);
+            --shadow-2: 0 18px 50px rgba(0,0,0,0.4);
+            --t: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(800px 500px at 85% -10%, rgba(0,229,138,0.10), transparent 60%),
+                radial-gradient(700px 500px at -10% 30%, rgba(93,164,255,0.08), transparent 60%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; }
+        p { color: var(--text-soft); font-size: 1rem; }
+        a { color: inherit; text-decoration: none; }
+        ul { list-style: none; }
+        button { font-family: inherit; cursor: pointer; }
+
+        .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 28px; position: relative; z-index: 1; }
+
+        .badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 6px 14px; border-radius: 999px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+            background: rgba(0,229,138,0.10);
+            color: var(--accent);
+            border: 1px solid rgba(0,229,138,0.25);
+        }
+        .badge .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            padding: 14px 24px; border-radius: 12px;
+            font-weight: 600; font-size: 0.95rem;
+            border: none; transition: var(--t);
+            font-family: 'Inter', sans-serif;
+        }
+        .btn-primary { background: var(--accent); color: #042417; }
+        .btn-primary:hover { background: var(--accent-2); transform: translateY(-2px); box-shadow: 0 12px 30px var(--accent-glow); }
+        .btn-ghost { background: rgba(255,255,255,0.06); color: var(--text); border: 1px solid var(--line); }
+        .btn-ghost:hover { background: rgba(255,255,255,0.10); border-color: rgba(255,255,255,0.18); }
+        .btn-link { background: transparent; color: var(--accent); padding: 10px 0; font-weight: 600; }
+        .btn-link i { transition: transform 0.3s ease; }
+        .btn-link:hover i { transform: translateX(4px); }
+
+        /* TOPBAR */
+        .topbar {
+            position: sticky; top: 0; z-index: 90;
+            background: rgba(10,14,26,0.7);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line);
+        }
+        .topbar-inner {
+            max-width: 1240px; margin: 0 auto;
+            padding: 14px 28px;
+            display: flex; align-items: center; gap: 24px;
+        }
+        .brand { display: flex; align-items: center; gap: 12px; }
+        .brand-logo {
+            width: 38px; height: 38px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            border-radius: 11px;
+            display: grid; place-items: center;
+            font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+            color: #042417;
+            box-shadow: 0 6px 18px rgba(0,229,138,0.25);
+            position: relative;
+        }
+        .brand-logo::after {
+            content: ''; position: absolute; inset: 2px;
+            border-radius: 9px; border: 1px dashed rgba(0,0,0,0.2);
+        }
+        .brand-text strong { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; letter-spacing: -0.01em; }
+        .brand-text span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--text-dim); letter-spacing: 0.12em; text-transform: uppercase; }
+
+        .topnav { display: flex; gap: 26px; margin-left: auto; }
+        .topnav a {
+            font-size: 0.88rem; color: var(--text-soft); font-weight: 500;
+            position: relative; padding: 6px 0;
+        }
+        .topnav a:hover { color: var(--text); }
+        .topnav a.active { color: var(--accent); }
+
+        .topbar-cta { display: flex; gap: 10px; align-items: center; }
+        .topbar-cta .btn { padding: 10px 18px; font-size: 0.88rem; }
+
+        .menu-toggle {
+            display: none; background: transparent; border: 1px solid var(--line);
+            color: var(--text); width: 42px; height: 42px; border-radius: 10px;
+            margin-left: auto;
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            padding: 80px 0 60px;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .hero-eyebrow { display: inline-flex; gap: 10px; align-items: center; margin-bottom: 24px; }
+        .hero h1 {
+            font-size: clamp(2.4rem, 4.4vw, 3.8rem);
+            margin-bottom: 22px;
+        }
+        .hero h1 .hl {
+            background: linear-gradient(120deg, var(--accent), #7CFFC1 60%, var(--info));
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .hero p.lead {
+            font-size: 1.08rem;
+            color: var(--text-dim);
+            max-width: 540px;
+            margin-bottom: 32px;
+        }
+        .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
+        .hero-trust {
+            display: flex; gap: 22px; flex-wrap: wrap;
+            padding-top: 26px; border-top: 1px solid var(--line);
+        }
+        .hero-trust .ti {
+            display: flex; gap: 10px; align-items: center;
+            font-size: 0.85rem; color: var(--text-dim);
+        }
+        .hero-trust .ti i { color: var(--accent); }
+
+        /* HERO ILLUSTRATION (DARF preview card) */
+        .darf-preview {
+            background: linear-gradient(180deg, var(--surface), var(--surface-2));
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            box-shadow: var(--shadow-2);
+            position: relative;
+            overflow: hidden;
+        }
+        .darf-preview::before {
+            content: '';
+            position: absolute; top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--info));
+        }
+        .darf-preview-head {
+            display: flex; align-items: center; justify-content: space-between;
+            margin-bottom: 22px;
+        }
+        .darf-preview-head .tag {
+            font-family: 'JetBrains Mono', monospace; font-size: 0.7rem;
+            color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase;
+        }
+        .darf-preview-head .light {
+            display: flex; gap: 6px;
+        }
+        .darf-preview-head .light span {
+            width: 9px; height: 9px; border-radius: 50%;
+            background: rgba(255,255,255,0.12);
+        }
+        .darf-preview-head .light span.on { background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+
+        .darf-preview h4 {
+            font-size: 1.1rem; margin-bottom: 4px; color: var(--text);
+        }
+        .darf-preview .sub { font-size: 0.82rem; color: var(--text-dim); margin-bottom: 22px; font-family: 'JetBrains Mono', monospace; }
+
+        .darf-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+        .darf-field {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 12px 14px;
+        }
+        .darf-field label {
+            display: block; font-family: 'JetBrains Mono', monospace;
+            font-size: 0.65rem; color: var(--text-dim);
+            text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px;
+        }
+        .darf-field .val { font-weight: 600; color: var(--text); font-size: 0.95rem; }
+        .darf-field.full { grid-column: 1 / -1; }
+        .darf-total {
+            display: flex; align-items: baseline; justify-content: space-between;
+            padding: 16px; border-radius: 12px;
+            background: rgba(0,229,138,0.10);
+            border: 1px solid rgba(0,229,138,0.25);
+            margin-bottom: 16px;
+        }
+        .darf-total .lbl { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; }
+        .darf-total .v { font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem; font-weight: 700; color: var(--text); }
+        .darf-barcode {
+            height: 38px;
+            background-image: repeating-linear-gradient(90deg,
+                #fff 0, #fff 2px, transparent 2px, transparent 4px,
+                #fff 4px, #fff 5px, transparent 5px, transparent 9px,
+                #fff 9px, #fff 12px, transparent 12px, transparent 14px);
+            background-color: #1A2340;
+            border-radius: 6px;
+            padding: 6px;
+            margin-bottom: 8px;
+        }
+        .darf-barcode-num { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--text-dim); text-align: center; }
+
+        .float-chip {
+            position: absolute;
+            background: var(--surface-2);
+            border: 1px solid var(--line);
+            padding: 12px 16px;
+            border-radius: 12px;
+            display: flex; align-items: center; gap: 10px;
+            box-shadow: var(--shadow-1);
+            font-size: 0.82rem;
+            animation: floaty 5s ease-in-out infinite;
+        }
+        .float-chip i { color: var(--accent); }
+        .float-chip strong { color: var(--text); display: block; }
+        .float-chip span { color: var(--text-dim); font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; }
+        .chip-1 { top: -18px; left: -28px; }
+        .chip-2 { bottom: 30px; right: -32px; animation-delay: 1.5s; }
+        @keyframes floaty {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* QUICK STRIP */
+        .quick-strip {
+            background: var(--surface);
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            padding: 28px 0;
+        }
+        .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+        .quick-card {
+            display: flex; align-items: center; gap: 14px;
+            padding: 16px 18px; border-radius: 12px;
+            background: var(--surface-2);
+            border: 1px solid var(--line);
+            transition: var(--t);
+        }
+        .quick-card:hover {
+            border-color: rgba(0,229,138,0.4);
+            transform: translateY(-3px);
+        }
+        .quick-icon {
+            width: 44px; height: 44px;
+            border-radius: 10px;
+            background: rgba(0,229,138,0.12);
+            color: var(--accent);
+            display: grid; place-items: center;
+            font-size: 1.05rem;
+        }
+        .quick-card strong { display: block; font-size: 0.92rem; color: var(--text); margin-bottom: 2px; }
+        .quick-card span { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--text-dim); }
+
+        /* SECTION BASE */
+        section.block { padding: 100px 0; position: relative; }
+        .sect-head { max-width: 760px; margin-bottom: 56px; }
+        .sect-tag {
+            display: inline-flex; align-items: center; gap: 10px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+            color: var(--accent); margin-bottom: 18px;
+        }
+        .sect-tag::before {
+            content: ''; width: 18px; height: 1px; background: var(--accent);
+        }
+        .sect-title {
+            font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+            margin-bottom: 14px;
+            color: var(--text);
+        }
+        .sect-title em { font-style: normal; color: var(--accent); }
+        .sect-sub { color: var(--text-dim); font-size: 1.05rem; }
+
+        /* WHAT IS DARF */
+        .what-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .what-text h3 {
+            font-size: 1.4rem; margin-bottom: 14px; color: var(--text);
+        }
+        .what-text p { margin-bottom: 16px; color: var(--text-soft); font-size: 1rem; }
+        .what-points {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+            margin-top: 26px;
+        }
+        .what-point {
+            padding: 16px; border-radius: 12px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+        }
+        .what-point i {
+            color: var(--accent); font-size: 1.1rem; margin-bottom: 10px; display: block;
+        }
+        .what-point strong { color: var(--text); display: block; font-size: 0.92rem; margin-bottom: 4px; }
+        .what-point span { color: var(--text-dim); font-size: 0.82rem; }
+
+        .what-side {
+            background: linear-gradient(180deg, var(--surface), var(--surface-2));
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+        .what-side::before {
+            content: 'DARF';
+            position: absolute; right: -10px; bottom: -28px;
+            font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+            font-size: 11rem; color: rgba(255,255,255,0.025);
+            letter-spacing: -0.04em;
+        }
+        .what-side h4 {
+            font-size: 1.1rem; margin-bottom: 18px;
+        }
+        .what-flow { position: relative; padding-left: 30px; }
+        .what-flow::before {
+            content: ''; position: absolute; top: 14px; bottom: 14px; left: 11px;
+            width: 1px; background: var(--line);
+        }
+        .what-step {
+            position: relative; padding: 14px 0;
+        }
+        .what-step::before {
+            content: ''; position: absolute; left: -23px; top: 18px;
+            width: 9px; height: 9px; border-radius: 50%;
+            background: var(--accent); box-shadow: 0 0 0 4px rgba(0,229,138,0.15);
+        }
+        .what-step strong { display: block; color: var(--text); font-size: 0.95rem; margin-bottom: 4px; }
+        .what-step span { color: var(--text-dim); font-size: 0.85rem; }
+
+        /* DARF CODES CATALOG */
+        #codes { background: linear-gradient(180deg, var(--bg), var(--bg-2)); }
+        .codes-controls {
+            display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+            margin-bottom: 36px;
+        }
+        .search-box {
+            flex: 1; min-width: 240px;
+            display: flex; align-items: center; gap: 10px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            padding: 12px 16px; border-radius: 12px;
+        }
+        .search-box i { color: var(--text-dim); }
+        .search-box input {
+            background: transparent; border: none; outline: none;
+            color: var(--text); font-family: inherit; font-size: 0.95rem;
+            width: 100%;
+        }
+        .filter-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+        .filter-chip {
+            padding: 10px 16px; border-radius: 999px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            color: var(--text-soft);
+            font-size: 0.82rem; font-weight: 500;
+            transition: var(--t);
+        }
+        .filter-chip:hover { color: var(--text); border-color: rgba(255,255,255,0.18); }
+        .filter-chip.active {
+            background: rgba(0,229,138,0.12);
+            color: var(--accent);
+            border-color: rgba(0,229,138,0.4);
+        }
+
+        .codes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .code-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--t);
+            display: flex; flex-direction: column;
+            position: relative; overflow: hidden;
+        }
+        .code-card:hover {
+            border-color: rgba(0,229,138,0.35);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-1);
+        }
+        .code-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+        .code-pill {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem; padding: 4px 10px; border-radius: 6px;
+            background: rgba(93,164,255,0.12); color: var(--info);
+            letter-spacing: 0.06em;
+        }
+        .code-cat {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--text-dim);
+        }
+        .code-title { font-size: 1.05rem; margin-bottom: 6px; color: var(--text); font-family: 'Space Grotesk', sans-serif; font-weight: 600; }
+        .code-desc { color: var(--text-dim); font-size: 0.86rem; margin-bottom: 16px; flex-grow: 1; }
+        .code-meta {
+            display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;
+        }
+        .code-meta span {
+            font-family: 'JetBrains Mono', monospace; font-size: 0.68rem;
+            padding: 4px 8px; border-radius: 5px;
+            background: rgba(255,255,255,0.04);
+            color: var(--text-soft);
+            border: 1px solid var(--line);
+        }
+        .code-actions { display: flex; gap: 8px; }
+        .code-actions .btn { flex: 1; padding: 11px 14px; font-size: 0.85rem; }
+        .code-actions .btn.btn-primary i { font-size: 0.8rem; }
+
+        .codes-empty {
+            grid-column: 1 / -1;
+            padding: 40px;
+            text-align: center;
+            color: var(--text-dim);
+            background: var(--surface);
+            border: 1px dashed var(--line);
+            border-radius: var(--radius);
+        }
+
+        /* HOW STEPS */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+        .step-item {
+            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 28px 22px;
+            transition: var(--t);
+        }
+        .step-item:hover { transform: translateY(-4px); border-color: rgba(0,229,138,0.3); }
+        .step-num {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.6rem; font-weight: 700;
+            color: rgba(0,229,138,0.20);
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+        .step-item h4 { font-size: 1.05rem; margin-bottom: 8px; color: var(--text); }
+        .step-item p { color: var(--text-dim); font-size: 0.86rem; }
+
+        /* SICALC integration */
+        #sicalc { background: linear-gradient(180deg, var(--bg-2), var(--bg)); }
+        .sicalc-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+        }
+        .sicalc-img {
+            position: relative;
+            border-radius: var(--radius-lg);
+            background: linear-gradient(135deg, var(--surface), var(--surface-2));
+            padding: 36px;
+            border: 1px solid var(--line);
+            overflow: hidden;
+        }
+        .sicalc-img::before {
+            content: ''; position: absolute; inset: 0;
+            background: radial-gradient(500px 200px at 50% 110%, rgba(0,229,138,0.15), transparent 70%);
+            pointer-events: none;
+        }
+        .sicalc-window {
+            background: var(--bg);
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            overflow: hidden;
+        }
+        .sicalc-titlebar {
+            display: flex; align-items: center; gap: 8px;
+            padding: 10px 14px;
+            background: var(--bg-2);
+            border-bottom: 1px solid var(--line);
+        }
+        .sicalc-titlebar .b { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.10); }
+        .sicalc-titlebar .b.r { background: var(--danger); }
+        .sicalc-titlebar .b.y { background: var(--warn); }
+        .sicalc-titlebar .b.g { background: var(--accent); }
+        .sicalc-titlebar .url {
+            margin-left: 14px; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem;
+            color: var(--text-dim);
+        }
+        .sicalc-content { padding: 22px; }
+        .sicalc-line {
+            display: flex; justify-content: space-between;
+            padding: 10px 0; border-bottom: 1px dashed var(--line);
+            font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+        }
+        .sicalc-line:last-child { border-bottom: none; }
+        .sicalc-line .k { color: var(--text-dim); }
+        .sicalc-line .v { color: var(--text); }
+        .sicalc-line .v.ok { color: var(--accent); }
+        .sicalc-actions { display: flex; gap: 10px; margin-top: 18px; }
+        .sicalc-fake-btn {
+            background: var(--accent); color: #042417;
+            padding: 10px 16px; border-radius: 8px;
+            font-size: 0.82rem; font-weight: 600;
+            display: inline-flex; align-items: center; gap: 8px;
+        }
+        .sicalc-fake-btn.alt { background: rgba(255,255,255,0.06); color: var(--text); }
+
+        /* DISCLOSURE */
+        #papel { background: linear-gradient(180deg, var(--bg), var(--bg-2)); }
+        .disclosure-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius-lg);
+            padding: 50px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 50px;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .disclosure-card::before {
+            content: '';
+            position: absolute; top: -120px; right: -120px;
+            width: 360px; height: 360px;
+            background: radial-gradient(circle, rgba(0,229,138,0.08), transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .disclosure-tag {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 6px 14px; border-radius: 999px;
+            background: rgba(255,181,71,0.12);
+            color: var(--warn);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+        .disclosure-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+        .disclosure-roles {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            position: relative; z-index: 1;
+        }
+        .role-item {
+            display: flex; align-items: center; gap: 14px;
+            padding: 14px 16px;
+            background: var(--bg);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            transition: var(--t);
+        }
+        .role-item:hover { transform: translateX(4px); border-color: rgba(255,255,255,0.15); }
+        .role-ic {
+            width: 34px; height: 34px; border-radius: 9px;
+            display: grid; place-items: center;
+            font-size: 0.8rem; flex-shrink: 0;
+        }
+        .role-ok { background: rgba(0,229,138,0.15); color: var(--accent); }
+        .role-no { background: rgba(255,92,122,0.15); color: var(--danger); }
+        .role-item strong { display: block; color: var(--text); font-size: 0.92rem; margin-bottom: 2px; }
+        .role-item span { color: var(--text-dim); font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; }
+
+        /* COURSE */
+        #course { background: linear-gradient(180deg, var(--bg), #050810); }
+        .course-card {
+            background:
+                radial-gradient(800px 400px at -10% -10%, rgba(0,229,138,0.10), transparent 60%),
+                radial-gradient(700px 300px at 110% 110%, rgba(93,164,255,0.10), transparent 60%),
+                linear-gradient(180deg, var(--surface), var(--surface-2));
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 56px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 60px;
+            align-items: center;
+            box-shadow: var(--shadow-2);
+        }
+        .course-tag {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 6px 12px; border-radius: 999px;
+            background: rgba(255,181,71,0.12); color: var(--warn);
+            font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+        .course-card h2 { font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 16px; color: var(--text); }
+        .course-card h2 em { font-style: normal; color: var(--accent); }
+        .course-card > div > p { color: var(--text-soft); margin-bottom: 24px; font-size: 1.02rem; }
+        .course-modules {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 28px;
+        }
+        .course-mod {
+            display: flex; gap: 12px; align-items: center;
+            padding: 12px 14px; border-radius: 10px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--line);
+        }
+        .course-mod i { color: var(--accent); }
+        .course-mod span { font-size: 0.85rem; color: var(--text); font-weight: 500; }
+        .course-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+        .course-price {
+            background: var(--bg);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+        .course-price .pop {
+            position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+            background: var(--accent); color: #042417;
+            font-family: 'JetBrains Mono', monospace; font-size: 0.7rem;
+            padding: 4px 14px; border-radius: 999px;
+            font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+        }
+        .course-price h4 { font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; margin-bottom: 8px; color: var(--text); }
+        .course-price .from { font-size: 0.78rem; color: var(--text-dim); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace; }
+        .course-price .price { font-family: 'Space Grotesk', sans-serif; font-size: 3.2rem; font-weight: 700; color: var(--text); line-height: 1; margin-bottom: 4px; }
+        .course-price .price small { font-size: 1rem; color: var(--text-dim); margin-left: 4px; font-weight: 400; }
+        .course-price .cycle { color: var(--text-dim); font-size: 0.85rem; margin-bottom: 22px; }
+        .course-price ul { text-align: left; margin-bottom: 24px; }
+        .course-price ul li {
+            padding: 8px 0; font-size: 0.86rem; color: var(--text-soft);
+            display: flex; gap: 10px; align-items: flex-start;
+        }
+        .course-price ul li i { color: var(--accent); margin-top: 4px; font-size: 0.78rem; }
+        .course-price .btn { width: 100%; }
+
+        /* TESTIMONIALS */
+        .testi-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+        }
+        .testi-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 26px;
+            position: relative;
+        }
+        .testi-quote {
+            font-size: 2.6rem;
+            color: rgba(0,229,138,0.4);
+            font-family: 'Space Grotesk', sans-serif;
+            line-height: 0.4;
+            margin-bottom: 14px;
+        }
+        .testi-card p { color: var(--text-soft); font-size: 0.92rem; margin-bottom: 22px; }
+        .testi-author { display: flex; align-items: center; gap: 12px; }
+        .testi-avatar {
+            width: 42px; height: 42px; border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--info));
+            display: grid; place-items: center;
+            font-weight: 700; color: #042417;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .testi-author strong { display: block; color: var(--text); font-size: 0.9rem; }
+        .testi-author span { color: var(--text-dim); font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; }
+
+        /* FAQ */
+        #faq { background: var(--bg-2); }
+        .faq-list { max-width: 820px; margin: 0 auto; }
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: var(--t);
+        }
+        .faq-q {
+            width: 100%; text-align: left; background: transparent; border: none;
+            padding: 22px 24px;
+            font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1rem;
+            color: var(--text); cursor: pointer;
+            display: flex; align-items: center; justify-content: space-between;
+            gap: 16px;
+        }
+        .faq-q i { color: var(--accent); transition: transform 0.3s ease; flex-shrink: 0; }
+        .faq-item.open { border-color: rgba(0,229,138,0.3); }
+        .faq-item.open .faq-q i { transform: rotate(45deg); }
+        .faq-a {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.4s ease;
+            color: var(--text-dim);
+        }
+        .faq-item.open .faq-a { max-height: 320px; }
+        .faq-a p {
+            padding: 0 24px 22px; color: var(--text-dim); font-size: 0.92rem;
+        }
+
+        /* FINAL CTA */
+        .final-cta {
+            background: linear-gradient(120deg, var(--accent), var(--accent-2));
+            color: #042417;
+            border-radius: var(--radius-lg);
+            padding: 60px 56px;
+            display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center;
+            position: relative; overflow: hidden;
+        }
+        .final-cta::before {
+            content: '';
+            position: absolute; top: -120px; right: -80px;
+            width: 360px; height: 360px;
+            background: rgba(255,255,255,0.10); border-radius: 50%;
+        }
+        .final-cta::after {
+            content: '';
+            position: absolute; bottom: -90px; right: 80px;
+            width: 220px; height: 220px;
+            background: rgba(0,0,0,0.08); border-radius: 50%;
+        }
+        .final-cta h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); color: #042417; margin-bottom: 12px; position: relative; }
+        .final-cta p { color: rgba(4,36,23,0.75); font-size: 1.05rem; max-width: 480px; position: relative; }
+        .final-cta-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end; position: relative; }
+        .final-cta .btn-primary { background: #042417; color: var(--accent); }
+        .final-cta .btn-primary:hover { background: #000; box-shadow: 0 12px 28px rgba(0,0,0,0.3); }
+        .final-cta .btn-ghost { background: rgba(4,36,23,0.10); color: #042417; border-color: rgba(4,36,23,0.2); }
+        .final-cta .btn-ghost:hover { background: rgba(4,36,23,0.18); }
+
+        /* FOOTER */
+        footer {
+            background: #050810;
+            border-top: 1px solid var(--line);
+            padding: 70px 0 30px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 30px;
+        }
+        .footer-brand p { color: var(--text-dim); font-size: 0.88rem; margin: 18px 0 22px; max-width: 320px; }
+        .social { display: flex; gap: 8px; }
+        .social a {
+            width: 38px; height: 38px; border-radius: 10px;
+            background: var(--surface); color: var(--text-soft);
+            border: 1px solid var(--line);
+            display: grid; place-items: center;
+            transition: var(--t);
+        }
+        .social a:hover { background: var(--accent); color: #042417; border-color: var(--accent); }
+        .footer-col h5 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase;
+            color: var(--accent); margin-bottom: 18px;
+        }
+        .footer-col ul li { padding: 6px 0; }
+        .footer-col ul li a { color: var(--text-dim); font-size: 0.88rem; transition: var(--t); }
+        .footer-col ul li a:hover { color: var(--text); }
+        .footer-contact li a, .footer-contact li .addr { display: inline-flex; gap: 10px; align-items: flex-start; color: var(--text-dim); font-size: 0.88rem; line-height: 1.5; }
+        .footer-contact li .addr { color: var(--text-dim); }
+        .footer-contact li i { color: var(--accent); margin-top: 4px; width: 14px; text-align: center; flex-shrink: 0; }
+        .footer-bottom {
+            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+            color: var(--text-dim); font-size: 0.78rem;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* WHATSAPP */
+        .wa {
+            position: fixed; right: 22px; bottom: 22px; z-index: 80;
+            width: 58px; height: 58px; border-radius: 50%;
+            background: #25D366; color: #fff;
+            display: grid; place-items: center;
+            box-shadow: 0 10px 24px rgba(37,211,102,0.4);
+            font-size: 1.6rem;
+            transition: var(--t);
+        }
+        .wa:hover { transform: scale(1.08); }
+
+        /* MODAL */
+        .modal-back {
+            position: fixed; inset: 0;
+            background: rgba(5,8,16,0.7);
+            backdrop-filter: blur(6px);
+            z-index: 200;
+            display: none;
+            align-items: center; justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.25s ease;
+        }
+        .modal-back.show { display: flex; opacity: 1; }
+        .modal {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            max-width: 540px; width: 100%;
+            padding: 36px;
+            position: relative;
+            box-shadow: var(--shadow-2);
+        }
+        .modal-close {
+            position: absolute; top: 18px; right: 18px;
+            background: transparent; border: 1px solid var(--line); color: var(--text);
+            width: 36px; height: 36px; border-radius: 8px;
+            transition: var(--t);
+        }
+        .modal-close:hover { background: rgba(255,255,255,0.08); }
+        .modal-icon {
+            width: 56px; height: 56px; border-radius: 14px;
+            background: rgba(0,229,138,0.15);
+            color: var(--accent); display: grid; place-items: center;
+            font-size: 1.4rem; margin-bottom: 18px;
+        }
+        .modal h3 { font-size: 1.4rem; margin-bottom: 8px; }
+        .modal .modal-code {
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--accent); font-size: 0.88rem; margin-bottom: 18px;
+            display: inline-block;
+            padding: 4px 10px; border-radius: 6px;
+            background: rgba(0,229,138,0.1);
+            border: 1px solid rgba(0,229,138,0.25);
+        }
+        .modal p { color: var(--text-dim); margin-bottom: 22px; font-size: 0.95rem; }
+        .modal-options { display: grid; gap: 10px; margin-bottom: 16px; }
+        .modal-opt {
+            display: flex; align-items: center; gap: 14px;
+            padding: 16px;
+            background: var(--bg);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            color: var(--text); text-decoration: none;
+            transition: var(--t);
+        }
+        .modal-opt:hover { border-color: rgba(0,229,138,0.4); transform: translateX(4px); }
+        .modal-opt-ic {
+            width: 38px; height: 38px; border-radius: 9px;
+            background: rgba(0,229,138,0.1); color: var(--accent);
+            display: grid; place-items: center;
+        }
+        .modal-opt strong { display: block; font-size: 0.95rem; margin-bottom: 2px; }
+        .modal-opt span { font-size: 0.8rem; color: var(--text-dim); font-family: 'JetBrains Mono', monospace; }
+        .modal-foot { font-size: 0.78rem; color: var(--text-dim); text-align: center; }
+
+        /* REVEAL ANIMATION */
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .reveal.in { opacity: 1; transform: translateY(0); }
+
+        /* RESPONSIVE */
+        @media (max-width: 1100px) {
+            .hero-grid, .what-grid, .sicalc-grid { grid-template-columns: 1fr; gap: 40px; }
+            .codes-grid { grid-template-columns: repeat(2, 1fr); }
+            .quick-grid { grid-template-columns: repeat(2, 1fr); }
+            .steps-grid { grid-template-columns: repeat(2, 1fr); }
+            .course-card { grid-template-columns: 1fr; padding: 36px; gap: 30px; }
+            .testi-grid { grid-template-columns: 1fr 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+            .final-cta { grid-template-columns: 1fr; text-align: left; padding: 40px; }
+            .final-cta-actions { justify-content: flex-start; }
+            .float-chip.chip-2 { right: 0; }
+            .float-chip.chip-1 { left: 0; }
+        }
+        @media (max-width: 720px) {
+            .topnav { display: none; }
+            .topbar-cta .btn-ghost { display: none; }
+            .menu-toggle { display: grid; place-items: center; }
+            .hero { padding: 50px 0 40px; }
+            section.block { padding: 70px 0; }
+            .codes-grid, .testi-grid, .quick-grid, .steps-grid, .what-points, .course-modules { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+            .modal { padding: 26px; }
+            .course-card { padding: 28px; }
+        }
+
+        /* MOBILE NAV PANEL */
+        .mobile-nav {
+            position: fixed; top: 70px; left: 16px; right: 16px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 14px;
+            z-index: 80;
+            display: none;
+            box-shadow: var(--shadow-2);
+        }
+        .mobile-nav.open { display: block; }
+        .mobile-nav a {
+            display: block;
+            padding: 12px 14px;
+            border-radius: 10px;
+            color: var(--text-soft);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .mobile-nav a:hover { background: rgba(255,255,255,0.05); color: var(--text); }
+    </style>
+</head>
+<body>
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="#top" class="brand">
+                <div class="brand-logo">DP</div>
+                <div class="brand-text">
+                    <strong>DARF Pronto</strong>
+                    <span>SICALC · Online</span>
+                </div>
+            </a>
+            <nav class="topnav">
+                <a href="#what">O que é DARF</a>
+                <a href="#codes">Códigos DARF</a>
+                <a href="#how">Como funciona</a>
+                <a href="#sicalc">SICALC</a>
+                <a href="#papel">Nosso papel</a>
+                <a href="#course">Curso</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="topbar-cta">
+                <a href="tel:+551136679888" class="btn btn-ghost"><i class="fas fa-phone"></i> (11) 3667-9888</a>
+                <a href="#codes" class="btn btn-primary"><i class="fas fa-bolt"></i> Emitir DARF</a>
+            </div>
+            <button class="menu-toggle" id="menuBtn" aria-label="Abrir menu"><i class="fas fa-bars"></i></button>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#what">O que é DARF</a>
+            <a href="#codes">Códigos DARF</a>
+            <a href="#how">Como funciona</a>
+            <a href="#sicalc">SICALC</a>
+            <a href="#papel">Nosso papel</a>
+            <a href="#course">Curso</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+        <div class="wrap hero-grid">
+            <div class="hero-left">
+                <div class="hero-eyebrow">
+                    <span class="badge"><span class="dot"></span> Atalho direto para o SICALC</span>
+                </div>
+                <h1>
+                    Emita seu <span class="hl">DARF</span> em minutos, sem erro de código nem multa.
+                </h1>
+                <p class="lead">
+                    Chega de se perder no SICALC tentando descobrir qual código usar. Aqui você acha o seu DARF, entende o que é, calcula com juros e gera o documento pronto para pagar.
+                </p>
+                <div class="hero-cta">
+                    <a href="#codes" class="btn btn-primary"><i class="fas fa-bolt"></i> Emitir DARF agora</a>
+                    <a href="#what" class="btn btn-ghost"><i class="fas fa-circle-info"></i> O que é DARF?</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="ti"><i class="fas fa-shield-halved"></i> Integração oficial com o SICALC</div>
+                    <div class="ti"><i class="fas fa-clock"></i> Geração em até 90 segundos</div>
+                    <div class="ti"><i class="fas fa-lock"></i> Dados protegidos · LGPD</div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="darf-preview reveal">
+                    <div class="darf-preview-head">
+                        <span class="tag">Documento DARF</span>
+                        <div class="light"><span class="on"></span><span class="on"></span><span></span></div>
+                    </div>
+                    <h4>Receita Federal do Brasil</h4>
+                    <div class="sub">Documento de Arrecadação</div>
+                    <div class="darf-fields">
+                        <div class="darf-field">
+                            <label>Código da Receita</label>
+                            <div class="val">0190</div>
+                        </div>
+                        <div class="darf-field">
+                            <label>Período de Apuração</label>
+                            <div class="val">04/2026</div>
+                        </div>
+                        <div class="darf-field full">
+                            <label>Contribuinte</label>
+                            <div class="val">João da Silva — CPF 123.456.789-00</div>
+                        </div>
+                        <div class="darf-field">
+                            <label>Vencimento</label>
+                            <div class="val">31/05/2026</div>
+                        </div>
+                        <div class="darf-field">
+                            <label>Multa + Juros</label>
+                            <div class="val">R$ 0,00</div>
+                        </div>
+                    </div>
+                    <div class="darf-total">
+                        <span class="lbl">Valor total</span>
+                        <span class="v">R$ 482,90</span>
+                    </div>
+                    <div class="darf-barcode"></div>
+                    <div class="darf-barcode-num">85800000004 8 82900100190 4 31052026000 7 482900045132 1</div>
+                    <div class="float-chip chip-1">
+                        <i class="fas fa-circle-check"></i>
+                        <div>
+                            <strong>Código validado</strong>
+                            <span>SICALC</span>
+                        </div>
+                    </div>
+                    <div class="float-chip chip-2">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <strong>Pronto em 90s</strong>
+                            <span>Gerado automaticamente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK STRIP -->
+    <div class="quick-strip">
+        <div class="wrap quick-grid">
+            <button class="quick-card" data-emit data-code="0190" data-name="IRPF — Carnê-Leão (Mensalão)">
+                <div class="quick-icon"><i class="fas fa-user-tie"></i></div>
+                <div>
+                    <strong>Carnê-Leão</strong>
+                    <span>Código 0190</span>
+                </div>
+            </button>
+            <button class="quick-card" data-emit data-code="6015" data-name="IRPF — Renda Variável (Bolsa)">
+                <div class="quick-icon"><i class="fas fa-chart-line"></i></div>
+                <div>
+                    <strong>Renda Variável</strong>
+                    <span>Código 6015</span>
+                </div>
+            </button>
+            <button class="quick-card" data-emit data-code="4600" data-name="IRPF — Ganho de Capital">
+                <div class="quick-icon"><i class="fas fa-house-chimney"></i></div>
+                <div>
+                    <strong>Ganho de Capital</strong>
+                    <span>Código 4600</span>
+                </div>
+            </button>
+            <button class="quick-card" data-emit data-code="3208" data-name="IRRF — Aluguéis e Royalties (PF)">
+                <div class="quick-icon"><i class="fas fa-key"></i></div>
+                <div>
+                    <strong>Aluguéis</strong>
+                    <span>Código 3208</span>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <!-- WHAT IS DARF -->
+    <section class="block" id="what">
+        <div class="wrap">
+            <div class="sect-head">
+                <div class="sect-tag">O que é DARF</div>
+                <h2 class="sect-title">Um documento que assusta — mas <em>não precisa ser difícil</em>.</h2>
+                <p class="sect-sub">O DARF (Documento de Arrecadação de Receitas Federais) é o formulário oficial usado para pagar tributos federais administrados pela Receita Federal: IRPF, IRRF, IRPJ, CSLL, PIS, Cofins, IOF, e muito mais.</p>
+            </div>
+            <div class="what-grid">
+                <div class="what-text reveal">
+                    <h3>Para que serve, na prática?</h3>
+                    <p>Sempre que uma pessoa física ou jurídica precisa recolher um tributo federal específico — como o imposto sobre ganhos na bolsa, sobre aluguel recebido ou sobre rendimentos do exterior — o pagamento é feito através de um DARF.</p>
+                    <p>Cada situação tem um <strong>código de receita</strong> diferente. Errar o código significa que o pagamento não é reconhecido, gerando malha fina, juros e dor de cabeça desnecessária.</p>
+                    <div class="what-points">
+                        <div class="what-point">
+                            <i class="fas fa-hashtag"></i>
+                            <strong>Código da Receita</strong>
+                            <span>4 dígitos que identificam o tributo</span>
+                        </div>
+                        <div class="what-point">
+                            <i class="fas fa-calendar-day"></i>
+                            <strong>Período de Apuração</strong>
+                            <span>Mês e ano em que o fato ocorreu</span>
+                        </div>
+                        <div class="what-point">
+                            <i class="fas fa-id-card"></i>
+                            <strong>CPF ou CNPJ</strong>
+                            <span>Identificação do contribuinte</span>
+                        </div>
+                        <div class="what-point">
+                            <i class="fas fa-coins"></i>
+                            <strong>Valor + Juros + Multa</strong>
+                            <span>Calculado automaticamente pelo SICALC</span>
+                        </div>
+                    </div>
+                </div>
+                <aside class="what-side reveal">
+                    <h4>Antes era assim. Agora ficou simples.</h4>
+                    <div class="what-flow">
+                        <div class="what-step">
+                            <strong>Antes</strong>
+                            <span>Você abria o site da Receita, baixava o SICALC offline, instalava no Windows, descobria o código, preenchia tudo no braço…</span>
+                        </div>
+                        <div class="what-step">
+                            <strong>Agora</strong>
+                            <span>Você abre o DARF Pronto, escolhe a situação na linguagem que você fala, e o documento já sai pronto com vencimento, juros e código de barras.</span>
+                        </div>
+                        <div class="what-step">
+                            <strong>Em atraso?</strong>
+                            <span>Calculamos a multa de mora e os juros pela Selic acumulada — exatamente como o SICALC faria.</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARF CODES CATALOG -->
+    <section class="block" id="codes">
+        <div class="wrap">
+            <div class="sect-head">
+                <div class="sect-tag">Catálogo de códigos DARF</div>
+                <h2 class="sect-title">Encontre o seu código e <em>emita na hora</em>.</h2>
+                <p class="sect-sub">Pesquise por nome ou código. Cada item explica para que serve e gera o DARF imediatamente — sem você precisar abrir o SICALC.</p>
+            </div>
+
+            <div class="codes-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="codeSearch" placeholder="Buscar por código (ex: 0190) ou nome (ex: aluguel, bolsa, carne leão)…">
+                </div>
+                <div class="filter-chips" id="filterChips">
+                    <button class="filter-chip active" data-cat="todos">Todos</button>
+                    <button class="filter-chip" data-cat="pf">Pessoa Física</button>
+                    <button class="filter-chip" data-cat="pj">Pessoa Jurídica</button>
+                    <button class="filter-chip" data-cat="renda-variavel">Renda Variável</button>
+                    <button class="filter-chip" data-cat="retencoes">Retenções</button>
+                </div>
+            </div>
+
+            <div class="codes-grid" id="codesGrid">
+                <!-- preenchido por JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW STEPS -->
+    <section class="block" id="how">
+        <div class="wrap">
+            <div class="sect-head">
+                <div class="sect-tag">Como funciona</div>
+                <h2 class="sect-title">Quatro passos. <em>Nada mais</em>.</h2>
+                <p class="sect-sub">A gente cuida da parte chata para você focar só em uma coisa: pagar e dormir tranquilo.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-item reveal">
+                    <div class="step-num">01</div>
+                    <h4>Escolha o seu caso</h4>
+                    <p>Procure pelo código DARF ou pela situação real (Carnê-Leão, ganho na bolsa, aluguel recebido…).</p>
+                </div>
+                <div class="step-item reveal">
+                    <div class="step-num">02</div>
+                    <h4>Informe os dados</h4>
+                    <p>Apenas CPF/CNPJ, período de apuração e valor base. O resto a gente calcula.</p>
+                </div>
+                <div class="step-item reveal">
+                    <div class="step-num">03</div>
+                    <h4>Confira o cálculo</h4>
+                    <p>Mostramos o valor principal, multa de mora, juros Selic e o total atualizado até a data do pagamento.</p>
+                </div>
+                <div class="step-item reveal">
+                    <div class="step-num">04</div>
+                    <h4>Pague o DARF</h4>
+                    <p>Baixe em PDF, copie o código de barras ou pague direto via Pix. Comprovante salvo em sua conta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SICALC -->
+    <section class="block" id="sicalc">
+        <div class="wrap">
+            <div class="sicalc-grid">
+                <div class="sicalc-img reveal">
+                    <div class="sicalc-window">
+                        <div class="sicalc-titlebar">
+                            <span class="b r"></span><span class="b y"></span><span class="b g"></span>
+                            <span class="url">sicalc.receita.economia.gov.br/calcular</span>
+                        </div>
+                        <div class="sicalc-content">
+                            <div class="sicalc-line"><span class="k">Código de Receita</span><span class="v">0190</span></div>
+                            <div class="sicalc-line"><span class="k">Período de Apuração</span><span class="v">04/2026</span></div>
+                            <div class="sicalc-line"><span class="k">Vencimento</span><span class="v">31/05/2026</span></div>
+                            <div class="sicalc-line"><span class="k">Valor Principal</span><span class="v">R$ 482,90</span></div>
+                            <div class="sicalc-line"><span class="k">Multa de Mora</span><span class="v">R$ 0,00</span></div>
+                            <div class="sicalc-line"><span class="k">Juros (Selic)</span><span class="v">R$ 0,00</span></div>
+                            <div class="sicalc-line"><span class="k">Status</span><span class="v ok">DARF emitido</span></div>
+                            <div class="sicalc-actions">
+                                <span class="sicalc-fake-btn"><i class="fas fa-download"></i> Baixar PDF</span>
+                                <span class="sicalc-fake-btn alt"><i class="fas fa-qrcode"></i> Pix copia e cola</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sicalc-text">
+                    <div class="sect-tag">Integração com o SICALC</div>
+                    <h2 class="sect-title">Falamos a língua do <em>SICALC</em> — para você não precisar.</h2>
+                    <p class="sect-sub" style="margin-bottom: 28px;">O SICALC (Sistema de Cálculo de Acréscimos Legais) é a ferramenta oficial da Receita Federal para apuração de tributos com multa e juros. Por trás de cada DARF gerado aqui, usamos as mesmas regras do SICALC: Selic acumulada, multa de mora de 0,33% ao dia (limitada a 20%) e tabelas oficiais.</p>
+                    <ul style="display: grid; gap: 12px;">
+                        <li style="display:flex; gap:12px; align-items:flex-start;"><i class="fas fa-circle-check" style="color: var(--accent); margin-top:5px;"></i> <span style="color: var(--text-soft);">Cálculo idêntico ao SICALC oficial — sem aproximações.</span></li>
+                        <li style="display:flex; gap:12px; align-items:flex-start;"><i class="fas fa-circle-check" style="color: var(--accent); margin-top:5px;"></i> <span style="color: var(--text-soft);">Tabela Selic atualizada mensalmente.</span></li>
+                        <li style="display:flex; gap:12px; align-items:flex-start;"><i class="fas fa-circle-check" style="color: var(--accent); margin-top:5px;"></i> <span style="color: var(--text-soft);">DARFs em atraso recalculados automaticamente até a data do pagamento.</span></li>
+                        <li style="display:flex; gap:12px; align-items:flex-start;"><i class="fas fa-circle-check" style="color: var(--accent); margin-top:5px;"></i> <span style="color: var(--text-soft);">Histórico de cada documento gerado, sempre acessível.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCLOSURE / NOSSO PAPEL -->
+    <section class="block" id="papel">
+        <div class="wrap">
+            <div class="disclosure-card reveal">
+                <div class="disclosure-side">
+                    <span class="disclosure-tag"><i class="fas fa-circle-info"></i> Aviso importante</span>
+                    <h2 class="sect-title" style="margin-bottom: 16px;">Nós te <em>ensinamos</em> a emitir o DARF.<br>Nós não emitimos por você.</h2>
+                    <p style="font-size: 1.05rem; color: var(--text-soft); margin-bottom: 22px;">
+                        Para que fique 100% claro: a <strong style="color: var(--text);">DARF Pronto</strong> é uma empresa de <strong style="color: var(--accent);">educação tributária</strong>. O nosso produto principal é o <strong style="color: var(--text);">curso de DARF e SICALC</strong>, no qual você aprende, passo a passo, a apurar, calcular e gerar o seu próprio DARF — com segurança e independência.
+                    </p>
+                    <p style="color: var(--text-soft); margin-bottom: 26px;">
+                        Não realizamos a emissão do DARF no seu nome, não acessamos sua conta da Receita e não substituímos seu contador. Te damos a base, as ferramentas e o caminho — quem aperta o botão é você (ou o seu contador, se preferir).
+                    </p>
+                    <div class="disclosure-cta">
+                        <a href="#course" class="btn btn-primary"><i class="fas fa-graduation-cap"></i> Quero aprender no curso</a>
+                        <a href="https://wa.me/5511956990377" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> Tirar uma dúvida</a>
+                    </div>
+                </div>
+                <div class="disclosure-roles">
+                    <div class="role-item">
+                        <div class="role-ic role-ok"><i class="fas fa-check"></i></div>
+                        <div>
+                            <strong>Ensinamos a teoria e a prática</strong>
+                            <span>Aulas, planilhas e exemplos reais</span>
+                        </div>
+                    </div>
+                    <div class="role-item">
+                        <div class="role-ic role-ok"><i class="fas fa-check"></i></div>
+                        <div>
+                            <strong>Mostramos como usar o SICALC oficial</strong>
+                            <span>Passo a passo, do login ao DARF gerado</span>
+                        </div>
+                    </div>
+                    <div class="role-item">
+                        <div class="role-ic role-ok"><i class="fas fa-check"></i></div>
+                        <div>
+                            <strong>Tiramos suas dúvidas durante o curso</strong>
+                            <span>Suporte direto com instrutor</span>
+                        </div>
+                    </div>
+                    <div class="role-item">
+                        <div class="role-ic role-no"><i class="fas fa-xmark"></i></div>
+                        <div>
+                            <strong>Não emitimos DARF no seu nome</strong>
+                            <span>Quem opera o SICALC é você</span>
+                        </div>
+                    </div>
+                    <div class="role-item">
+                        <div class="role-ic role-no"><i class="fas fa-xmark"></i></div>
+                        <div>
+                            <strong>Não fazemos contabilidade</strong>
+                            <span>Não substituímos seu contador</span>
+                        </div>
+                    </div>
+                    <div class="role-item">
+                        <div class="role-ic role-no"><i class="fas fa-xmark"></i></div>
+                        <div>
+                            <strong>Não acessamos seu CPF/CNPJ</strong>
+                            <span>Seus dados ficam só com você</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSE -->
+    <section class="block" id="course">
+        <div class="wrap">
+            <div class="sect-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+                <div class="sect-tag" style="justify-content: center;">Curso DARF & SICALC</div>
+                <h2 class="sect-title">Quer entender de verdade o que está por trás de cada <em>DARF</em>?</h2>
+                <p class="sect-sub" style="margin: 0 auto;">Nosso curso completo ensina, do zero ao avançado, como dominar o SICALC, escolher os códigos certos e nunca mais errar uma apuração.</p>
+            </div>
+
+            <div class="course-card reveal">
+                <div>
+                    <span class="course-tag"><i class="fas fa-graduation-cap"></i> Curso completo</span>
+                    <h2>Domine o <em>DARF e o SICALC</em> de uma vez por todas</h2>
+                    <p>Mais de 12 horas de aulas práticas, com casos reais, planilhas, e o passo a passo para todas as situações que aparecem no dia a dia de quem trabalha com tributos federais — ou cuida da própria empresa.</p>
+                    <div class="course-modules">
+                        <div class="course-mod"><i class="fas fa-book-open"></i> <span>Módulo 1 — Fundamentos do DARF</span></div>
+                        <div class="course-mod"><i class="fas fa-calculator"></i> <span>Módulo 2 — SICALC na prática</span></div>
+                        <div class="course-mod"><i class="fas fa-list-ol"></i> <span>Módulo 3 — Tabela de códigos</span></div>
+                        <div class="course-mod"><i class="fas fa-percentage"></i> <span>Módulo 4 — Multa, juros e Selic</span></div>
+                        <div class="course-mod"><i class="fas fa-handshake"></i> <span>Módulo 5 — IRRF e retenções</span></div>
+                        <div class="course-mod"><i class="fas fa-chart-pie"></i> <span>Módulo 6 — Renda variável</span></div>
+                    </div>
+                    <div class="course-cta">
+                        <a href="#" class="btn btn-primary"><i class="fas fa-play"></i> Acessar primeira aula grátis</a>
+                        <a href="#" class="btn btn-ghost"><i class="fas fa-download"></i> Ementa completa (PDF)</a>
+                    </div>
+                </div>
+                <div class="course-price">
+                    <div class="pop">Mais vendido</div>
+                    <h4>Curso DARF & SICALC</h4>
+                    <div class="from">a partir de</div>
+                    <div class="price">R$ 49<small>,90</small></div>
+                    <div class="cycle">por mês · ou R$ 497 à vista</div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 12+ horas de aulas em vídeo</li>
+                        <li><i class="fas fa-check"></i> Planilhas e templates editáveis</li>
+                        <li><i class="fas fa-check"></i> Acesso vitalício a atualizações</li>
+                        <li><i class="fas fa-check"></i> Certificado de conclusão</li>
+                        <li><i class="fas fa-check"></i> Suporte direto com instrutor</li>
+                        <li><i class="fas fa-check"></i> Garantia de 7 dias</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-bolt"></i> Quero me inscrever</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="block">
+        <div class="wrap">
+            <div class="sect-head">
+                <div class="sect-tag">Quem já usa</div>
+                <h2 class="sect-title">A vida ficou <em>mais leve</em> depois do DARF Pronto.</h2>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card reveal">
+                    <div class="testi-quote">"</div>
+                    <p>Eu vivia perdida tentando descobrir qual código usar para o aluguel que recebo. Em três cliques saiu o DARF certo, com juros calculados. Salvou meu mês.</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">MC</div>
+                        <div>
+                            <strong>Mariana Castro</strong>
+                            <span>Proprietária · São Paulo/SP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-quote">"</div>
+                    <p>Faço day trade e o DARF 6015 todo mês era um inferno no SICALC. Agora gero e pago direto pelo Pix. O curso me ajudou a entender a lógica também.</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">RT</div>
+                        <div>
+                            <strong>Rafael Tavares</strong>
+                            <span>Investidor · Rio de Janeiro/RJ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="testi-quote">"</div>
+                    <p>Sou contadora e indico para clientes pessoa física. Reduziu MUITO o volume de chamados sobre Carnê-Leão e ganho de capital aqui no escritório.</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">PS</div>
+                        <div>
+                            <strong>Patrícia Souza</strong>
+                            <span>Contadora · Belo Horizonte/MG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="block" id="faq">
+        <div class="wrap">
+            <div class="sect-head" style="text-align:center; margin: 0 auto 56px;">
+                <div class="sect-tag" style="justify-content:center;">Perguntas frequentes</div>
+                <h2 class="sect-title">Tudo o que você precisa saber sobre o <em>DARF</em>.</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-q">O que é o código de receita do DARF? <i class="fas fa-plus"></i></button>
+                    <div class="faq-a"><p>É o número de 4 dígitos que identifica qual tributo você está pagando. Por exemplo, o código 0190 é usado para o Carnê-Leão (IRPF mensal de pessoas físicas com rendimentos sem retenção na fonte). Errar esse código significa pagar para o tributo errado.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Posso emitir DARF em atraso por aqui? <i class="fas fa-plus"></i></button>
+                    <div class="faq-a"><p>Sim. Basta informar o período de apuração original e a data prevista de pagamento. O sistema calcula automaticamente a multa de mora (0,33% ao dia, limitada a 20%) e os juros Selic acumulada.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">O cálculo é igual ao do SICALC oficial? <i class="fas fa-plus"></i></button>
+                    <div class="faq-a"><p>Sim. Usamos as mesmas regras, tabelas e bases oficiais publicadas pela Receita Federal. O resultado é idêntico ao que o SICALC produziria — apenas com uma interface mais simples.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Como pago o DARF gerado? <i class="fas fa-plus"></i></button>
+                    <div class="faq-a"><p>Você pode imprimir e pagar em qualquer banco, copiar a linha digitável e pagar pelo internet banking, ou pagar diretamente via Pix copia e cola. O comprovante fica salvo em sua conta.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">O curso de DARF e SICALC vale para concursos? <i class="fas fa-plus"></i></button>
+                    <div class="faq-a"><p>O curso é prático e voltado para uso profissional. Ele cobre toda a base teórica e prática que aparece em concursos da área tributária e fiscal, mas não substitui materiais específicos de banca.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Preciso ser contador para usar o DARF Pronto? <i class="fas fa-plus"></i></button>
+                    <div class="faq-a"><p>Não. A plataforma foi desenhada para qualquer pessoa que precisa pagar um tributo federal — investidores, autônomos, locadores, MEIs, profissionais liberais. As explicações são em linguagem simples.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="block">
+        <div class="wrap">
+            <div class="final-cta">
+                <div>
+                    <h2>Pronto para emitir seu primeiro DARF sem dor de cabeça?</h2>
+                    <p>Em menos de 2 minutos você já tem o documento na mão, com todos os cálculos do SICALC já feitos.</p>
+                </div>
+                <div class="final-cta-actions">
+                    <a href="#codes" class="btn btn-primary"><i class="fas fa-bolt"></i> Emitir DARF agora</a>
+                    <a href="#course" class="btn btn-ghost"><i class="fas fa-graduation-cap"></i> Conhecer o curso</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <div class="brand-logo">DP</div>
+                        <div class="brand-text">
+                            <strong>DARF Pronto</strong>
+                            <span>SICALC · Online</span>
+                        </div>
+                    </div>
+                    <p>Plataforma independente para emissão de DARF com integração ao SICALC. Não somos a Receita Federal — somos um atalho legal para quem precisa pagar tributos federais sem complicação.</p>
+                    <div class="social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/5511956990377" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>Plataforma</h5>
+                    <ul>
+                        <li><a href="#what">O que é DARF</a></li>
+                        <li><a href="#codes">Códigos DARF</a></li>
+                        <li><a href="#how">Como funciona</a></li>
+                        <li><a href="#sicalc">SICALC</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Curso</h5>
+                    <ul>
+                        <li><a href="#course">Curso DARF & SICALC</a></li>
+                        <li><a href="#course">Aula gratuita</a></li>
+                        <li><a href="#course">Ementa completa</a></li>
+                        <li><a href="#course">Para empresas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Contato</h5>
+                    <ul class="footer-contact">
+                        <li><a href="tel:+551136679888"><i class="fas fa-phone"></i> (11) 3667-9888</a></li>
+                        <li><a href="https://wa.me/5511956990377" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> (11) 95699-0377</a></li>
+                        <li><span class="addr"><i class="fas fa-location-dot"></i> Rua Augusta, 1537<br>São Paulo / SP · 01305-100<br>Brasil</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 DARF Pronto · CNPJ 23.161.590/0001-30 · Todos os direitos reservados</span>
+                <span>Feito no Brasil · v 2.4.1</span>
+            </div>
+        </div>
+    </footer>
+
+    <a class="wa" href="https://wa.me/5511956990377" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <!-- MODAL EMISSÃO -->
+    <div class="modal-back" id="modalBack">
+        <div class="modal">
+            <button class="modal-close" id="modalClose" aria-label="Fechar"><i class="fas fa-times"></i></button>
+            <div class="modal-icon"><i class="fas fa-bolt"></i></div>
+            <h3>Emitir DARF</h3>
+            <div class="modal-code" id="modalCode">Código —</div>
+            <p id="modalDesc">Escolha como você prefere prosseguir com a emissão. O cálculo é o mesmo em qualquer opção, baseado nas regras oficiais do SICALC.</p>
+            <div class="modal-options">
+                <a href="https://sicalc.receita.economia.gov.br" target="_blank" rel="noopener" class="modal-opt">
+                    <div class="modal-opt-ic"><i class="fas fa-arrow-up-right-from-square"></i></div>
+                    <div>
+                        <strong>Abrir o SICALC oficial</strong>
+                        <span>Você emite o DARF no site da Receita</span>
+                    </div>
+                </a>
+                <a href="#course" class="modal-opt">
+                    <div class="modal-opt-ic"><i class="fas fa-graduation-cap"></i></div>
+                    <div>
+                        <strong>Aprender no curso DARF & SICALC</strong>
+                        <span>Passo a passo guiado · com instrutor</span>
+                    </div>
+                </a>
+                <a href="https://wa.me/5511956990377" target="_blank" rel="noopener" class="modal-opt">
+                    <div class="modal-opt-ic"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <strong>Falar com nossa equipe</strong>
+                        <span>Tirar dúvidas pelo WhatsApp</span>
+                    </div>
+                </a>
+            </div>
+            <div class="modal-foot">A DARF Pronto é uma empresa de educação tributária — orientamos, mas não emitimos o DARF no seu nome.</div>
+        </div>
+    </div>
+
+    <script>
+        // ===== DARF CODES DATA =====
+        const DARF_CODES = [
+            { code: '0190', name: 'IRPF — Carnê-Leão', desc: 'Imposto de Renda mensal de pessoas físicas que recebem rendimentos sem retenção na fonte (autônomos, aluguéis recebidos de PF, exterior).', cat: ['pf'], tags: ['Mensal', 'PF', 'Sem retenção'] },
+            { code: '4600', name: 'IRPF — Ganho de Capital', desc: 'Imposto sobre o lucro obtido na venda de imóveis, veículos, ações e outros bens por pessoa física.', cat: ['pf'], tags: ['Imóveis', 'Veículos', 'Único'] },
+            { code: '6015', name: 'IRPF — Renda Variável (Bolsa)', desc: 'Imposto sobre ganhos líquidos em operações comuns na bolsa de valores (swing trade) por pessoa física.', cat: ['pf','renda-variavel'], tags: ['Bolsa', 'Mensal', '15%'] },
+            { code: '8053', name: 'IRPF — Day Trade', desc: 'Imposto sobre ganhos líquidos em operações de Day Trade na bolsa, com alíquota de 20%.', cat: ['pf','renda-variavel'], tags: ['Day Trade', 'Mensal', '20%'] },
+            { code: '3208', name: 'IRRF — Aluguéis e Royalties (PF)', desc: 'Retenção de IR sobre aluguéis e royalties pagos por pessoa jurídica a pessoa física.', cat: ['retencoes','pf'], tags: ['Aluguel', 'Retenção', 'PJ→PF'] },
+            { code: '0561', name: 'IRRF — Trabalho Assalariado', desc: 'Retenção de IR sobre salários, vantagens, aposentadorias e remunerações em geral pagas por PJ.', cat: ['retencoes'], tags: ['Salário', 'Mensal', 'Folha'] },
+            { code: '1708', name: 'IRRF — Serviços Profissionais (PJ)', desc: 'Retenção de IR sobre prestação de serviços profissionais entre pessoas jurídicas (consultoria, auditoria, advocacia).', cat: ['retencoes','pj'], tags: ['Serviços', 'PJ→PJ', '1,5%'] },
+            { code: '0220', name: 'IRPJ — Lucro Real (Estimativa)', desc: 'Imposto de Renda mensal das pessoas jurídicas tributadas pelo Lucro Real por estimativa.', cat: ['pj'], tags: ['Lucro Real', 'Mensal', 'PJ'] },
+            { code: '2089', name: 'CSLL — Estimativa Mensal', desc: 'Contribuição Social sobre o Lucro Líquido apurada por estimativa mensal pelo Lucro Real.', cat: ['pj'], tags: ['CSLL', 'Mensal', 'Lucro Real'] },
+            { code: '6912', name: 'IRPF — Aluguéis recebidos do Exterior', desc: 'IR sobre rendimentos de aluguéis e royalties recebidos do exterior por pessoa física residente no Brasil.', cat: ['pf'], tags: ['Exterior', 'Aluguel', 'Mensal'] },
+            { code: '5952', name: 'IRPF — Rendimentos Trabalho s/ vínculo', desc: 'IR mensal sobre rendimentos do trabalho recebidos por PF de outras pessoas físicas, sem vínculo empregatício.', cat: ['pf'], tags: ['Autônomo', 'Mensal', 'PF'] },
+            { code: '5232', name: 'IRPF — Fundos Imobiliários', desc: 'Imposto sobre ganhos de capital obtidos na alienação de cotas de Fundos Imobiliários (FIIs).', cat: ['pf','renda-variavel'], tags: ['FII', '20%', 'Mensal'] },
+        ];
+
+        const grid = document.getElementById('codesGrid');
+        const search = document.getElementById('codeSearch');
+        const chips = document.getElementById('filterChips');
+        let currentCat = 'todos';
+        let currentSearch = '';
+
+        function renderCodes() {
+            const q = currentSearch.trim().toLowerCase();
+            const filtered = DARF_CODES.filter(c => {
+                const matchCat = currentCat === 'todos' || c.cat.includes(currentCat);
+                const matchSearch = !q
+                    || c.code.toLowerCase().includes(q)
+                    || c.name.toLowerCase().includes(q)
+                    || c.desc.toLowerCase().includes(q)
+                    || c.tags.some(t => t.toLowerCase().includes(q));
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '<div class="codes-empty"><i class="fas fa-search" style="display:block; font-size:1.5rem; margin-bottom:10px; color:var(--accent);"></i> Nenhum código encontrado. Tente outro termo ou troque o filtro.</div>';
+                return;
+            }
+
+            grid.innerHTML = filtered.map(c => `
+                <article class="code-card">
+                    <div class="code-card-top">
+                        <span class="code-pill">DARF · ${c.code}</span>
+                        <span class="code-cat">${c.cat[0] === 'pf' ? 'Pessoa Física' : c.cat[0] === 'pj' ? 'Pessoa Jurídica' : c.cat[0] === 'retencoes' ? 'Retenções' : 'Renda Variável'}</span>
+                    </div>
+                    <h3 class="code-title">${c.name}</h3>
+                    <p class="code-desc">${c.desc}</p>
+                    <div class="code-meta">
+                        ${c.tags.map(t => `<span>${t}</span>`).join('')}
+                    </div>
+                    <div class="code-actions">
+                        <button class="btn btn-primary" data-emit data-code="${c.code}" data-name="${c.name}"><i class="fas fa-bolt"></i> Emitir DARF</button>
+                        <button class="btn btn-ghost" data-info data-code="${c.code}" data-name="${c.name}" data-desc="${c.desc.replace(/"/g, '&quot;')}"><i class="fas fa-circle-info"></i></button>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        renderCodes();
+
+        search.addEventListener('input', e => {
+            currentSearch = e.target.value;
+            renderCodes();
+        });
+
+        chips.addEventListener('click', e => {
+            const btn = e.target.closest('.filter-chip');
+            if (!btn) return;
+            chips.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+            btn.classList.add('active');
+            currentCat = btn.dataset.cat;
+            renderCodes();
+        });
+
+        // ===== MODAL =====
+        const modalBack = document.getElementById('modalBack');
+        const modalClose = document.getElementById('modalClose');
+        const modalCode = document.getElementById('modalCode');
+        const modalDesc = document.getElementById('modalDesc');
+
+        function openModal(code, name, descOverride) {
+            modalCode.textContent = `Código ${code} — ${name}`;
+            if (descOverride) {
+                modalDesc.textContent = descOverride;
+            } else {
+                modalDesc.textContent = 'Escolha como você prefere prosseguir com a emissão. O cálculo é o mesmo em qualquer opção, baseado nas regras oficiais do SICALC.';
+            }
+            modalBack.classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal() {
+            modalBack.classList.remove('show');
+            document.body.style.overflow = '';
+        }
+        modalClose.addEventListener('click', closeModal);
+        modalBack.addEventListener('click', e => {
+            if (e.target === modalBack) closeModal();
+        });
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        document.body.addEventListener('click', e => {
+            const emitBtn = e.target.closest('[data-emit]');
+            if (emitBtn) {
+                e.preventDefault();
+                openModal(emitBtn.dataset.code, emitBtn.dataset.name);
+                return;
+            }
+            const infoBtn = e.target.closest('[data-info]');
+            if (infoBtn) {
+                e.preventDefault();
+                openModal(infoBtn.dataset.code, infoBtn.dataset.name, infoBtn.dataset.desc);
+            }
+        });
+
+        // ===== FAQ =====
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const q = item.querySelector('.faq-q');
+            q.addEventListener('click', () => {
+                const open = item.classList.contains('open');
+                document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+                if (!open) item.classList.add('open');
+            });
+        });
+
+        // ===== MOBILE NAV =====
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        menuBtn.addEventListener('click', () => mobileNav.classList.toggle('open'));
+        mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNav.classList.remove('open')));
+
+        // ===== REVEAL =====
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        // ===== ACTIVE NAV =====
+        const sections = ['what','codes','how','sicalc','papel','course','faq'].map(id => document.getElementById(id)).filter(Boolean);
+        const navLinks = document.querySelectorAll('.topnav a');
+        const navIo = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+                }
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        sections.forEach(s => navIo.observe(s));
+    </script>
+</body>
+</html>
